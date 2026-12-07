@@ -1,0 +1,1524 @@
+{
+  "generated_at": "2026-12-07T18:22:00.256609+00:00",
+  "week": "2026-W50",
+  "methodology": {
+    "headline": "Estimated ranking. Reels are discovered natively on Instagram via Hashtag Search and Business Discovery, and supplemented with YouTube Shorts cross-posts where a view count is only available there. Rows are ranked on whichever metric Instagram actually publishes for them — views, or likes and comments — with each basis standardised against its own cohort.",
+    "not_claimed": "This is not Meta's internal ranking and does not reproduce it. No Instagram scraping is performed, and no view count is ever estimated from likes.",
+    "sources": [
+      "Instagram Hashtag Search (Graph API)",
+      "Instagram Business Discovery (Graph API)",
+      "Instagram Graph API (own account)",
+      "Instagram oEmbed (tokenless)",
+      "YouTube Data API v3",
+      "Reddit API",
+      "Wikimedia Pageviews API"
+    ]
+  },
+  "stats": {
+    "candidates": 282,
+    "clusters": 258,
+    "with_view_counts": 258,
+    "instagram_permalinks": 0,
+    "platforms": [
+      "youtube"
+    ]
+  },
+  "reach": {
+    "verdict": "unrated",
+    "anchored": false,
+    "best_tier": "unrated",
+    "best_scale": 22968929.0,
+    "tiers": {
+      "unrated": 10
+    },
+    "headline": "No stored history to compare against, so these results cannot be placed on a scale. 10 of 10 clear a basic floor of 5,000."
+  },
+  "top": [
+    {
+      "cluster_id": "4139a21c95849614",
+      "rank": 1,
+      "vvs": 6.7843,
+      "title": "THIS WASN’T EASY TO FILM 👆😳 #shorts #viral #dance ​⁠#subscribe ​⁠​⁠",
+      "creator": "Cadel and Mia",
+      "published_at": "2026-12-06T09:55:07+00:00",
+      "duration_s": 30.0,
+      "views": 9928489,
+      "measurement_basis": "views",
+      "reach_tier": "unrated",
+      "reach_percentile": null,
+      "instagram_native": false,
+      "discovered_via": null,
+      "likes": 167927,
+      "comments": 802,
+      "shares": 0,
+      "views_per_hour": 305992.1,
+      "platforms": [
+        "youtube"
+      ],
+      "breadth": 1,
+      "urls": {
+        "youtube": "https://www.youtube.com/shorts/-S7epq7jJ7o"
+      },
+      "instagram_url": null,
+      "instagram_embed": null,
+      "thumbnail": "https://i.ytimg.com/vi/-S7epq7jJ7o/hqdefault.jpg",
+      "regions": [
+        "ID"
+      ],
+      "tags": {
+        "hooks": [
+          "trend_ride"
+        ],
+        "primary_hook": "trend_ride",
+        "topic": "music_dance",
+        "duration_s": 30.0,
+        "duration_bucket": "long_30_60s",
+        "platforms": [
+          "youtube"
+        ],
+        "regions": [
+          "ID"
+        ],
+        "region_count": 1,
+        "creator": "Cadel and Mia",
+        "has_instagram_mirror": false,
+        "caption_words": 11,
+        "caption_len_bucket": "caption_medium_11_30w",
+        "hashtag_count": 4,
+        "hashtag_bucket": "tags_4_10",
+        "emoji_count": 2,
+        "has_emoji": true,
+        "has_question": false,
+        "has_cta": false,
+        "ctas": [],
+        "has_number_in_hook": false,
+        "all_caps_words": 4,
+        "entities": [
+          "dance",
+          "wasn",
+          "easy"
+        ],
+        "reach_tier": "unrated",
+        "reach_percentile": null
+      },
+      "score_breakdown": {
+        "magnitude": 0.951,
+        "velocity": 1.773,
+        "acceleration": 0.771,
+        "breadth": 0.0,
+        "engagement_quality": 0.441,
+        "share_ratio": 0.0,
+        "topic_momentum": 0.0,
+        "recency": 2.734
+      },
+      "score_explanation": [
+        "boosted by views accumulated per hour since posting (+2.84)",
+        "boosted by posted very recently in the window (+1.64)",
+        "boosted by its view rate was still climbing at last check (+1.00)",
+        "boosted by sheer view count (+0.95)"
+      ],
+      "why_it_worked": [
+        "Opens on a 'trend ride' hook: \"THIS WASN’T EASY TO FILM 👆😳    ​⁠ ​⁠​⁠\"",
+        "No detectable topic spike behind it — the performance came from execution, which is the more repeatable kind.",
+        "[moderate] an 11-30 word caption + a 30-60s runtime → 1.55x more likely to reach the week's top quartile (77 clips, 39% hit rate vs a 25% base rate; 95% CI 29-50%; q=0.021 across 86 tested)",
+        "[tentative] capitalised words in the hook → 1.31x more likely to reach the week's top quartile (58 clips, 33% hit rate vs a 25% base rate; 95% CI 22-46%; q=0.090 across 86 tested)",
+        "[moderate] an 11-30 word caption + an emoji in the caption → 1.17x more likely to reach the week's top quartile (221 clips, 29% hit rate vs a 25% base rate; 95% CI 24-36%; q=0.013 across 86 tested)"
+      ],
+      "evidence": [
+        {
+          "rule": "an 11-30 word caption + a 30-60s runtime → 1.55x more likely to reach the week's top quartile (77 clips, 39% hit rate vs a 25% base rate; 95% CI 29-50%; q=0.021 across 86 tested)",
+          "lift": 1.5539286967858397,
+          "n": 77,
+          "confidence": "moderate",
+          "attributes": [
+            "caption:caption_medium_11_30w",
+            "duration:long_30_60s"
+          ]
+        },
+        {
+          "rule": "capitalised words in the hook → 1.31x more likely to reach the week's top quartile (58 clips, 33% hit rate vs a 25% base rate; 95% CI 22-46%; q=0.090 across 86 tested)",
+          "lift": 1.3065503927572892,
+          "n": 58,
+          "confidence": "tentative",
+          "attributes": [
+            "hook:shouty_caps"
+          ]
+        },
+        {
+          "rule": "an 11-30 word caption + an emoji in the caption → 1.17x more likely to reach the week's top quartile (221 clips, 29% hit rate vs a 25% base rate; 95% CI 24-36%; q=0.013 across 86 tested)",
+          "lift": 1.1730638201226438,
+          "n": 221,
+          "confidence": "moderate",
+          "attributes": [
+            "caption:caption_medium_11_30w",
+            "caption:has_emoji"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "90b702a361e48c53",
+      "rank": 2,
+      "vvs": 6.2973,
+      "title": "#comedy #humor #funil #trollagens #funny #risada #viral #memes #casal #pegadinha #familia #shorts",
+      "creator": "JULIANA ALVES OFICIAL",
+      "published_at": "2026-12-05T13:17:39+00:00",
+      "duration_s": 15.0,
+      "views": 22968929,
+      "measurement_basis": "views",
+      "reach_tier": "unrated",
+      "reach_percentile": null,
+      "instagram_native": false,
+      "discovered_via": null,
+      "likes": 76616,
+      "comments": 49,
+      "shares": 0,
+      "views_per_hour": 432789.2,
+      "platforms": [
+        "youtube"
+      ],
+      "breadth": 1,
+      "urls": {
+        "youtube": "https://www.youtube.com/shorts/Un9ezL--mFE"
+      },
+      "instagram_url": null,
+      "instagram_embed": null,
+      "thumbnail": "https://i.ytimg.com/vi/Un9ezL--mFE/hqdefault.jpg",
+      "regions": [
+        "GB"
+      ],
+      "tags": {
+        "hooks": [
+          "trend_ride"
+        ],
+        "primary_hook": "trend_ride",
+        "topic": "comedy",
+        "duration_s": 15.0,
+        "duration_bucket": "mid_15_30s",
+        "platforms": [
+          "youtube"
+        ],
+        "regions": [
+          "GB"
+        ],
+        "region_count": 1,
+        "creator": "JULIANA ALVES OFICIAL",
+        "has_instagram_mirror": false,
+        "caption_words": 12,
+        "caption_len_bucket": "caption_medium_11_30w",
+        "hashtag_count": 12,
+        "hashtag_bucket": "tags_11_plus",
+        "emoji_count": 0,
+        "has_emoji": false,
+        "has_question": false,
+        "has_cta": false,
+        "ctas": [],
+        "has_number_in_hook": false,
+        "all_caps_words": 0,
+        "entities": [
+          "comedy",
+          "humor",
+          "funil"
+        ],
+        "reach_tier": "unrated",
+        "reach_percentile": null
+      },
+      "score_breakdown": {
+        "magnitude": 1.625,
+        "velocity": 2.034,
+        "acceleration": 0.848,
+        "breadth": 0.0,
+        "engagement_quality": -0.879,
+        "share_ratio": 0.0,
+        "topic_momentum": 0.0,
+        "recency": 1.7
+      },
+      "score_explanation": [
+        "boosted by views accumulated per hour since posting (+3.25)",
+        "boosted by sheer view count (+1.62)",
+        "boosted by its view rate was still climbing at last check (+1.10)",
+        "boosted by posted very recently in the window (+1.02)"
+      ],
+      "why_it_worked": [
+        "Opens on a 'trend ride' hook: \"\"",
+        "No detectable topic spike behind it — the performance came from execution, which is the more repeatable kind.",
+        "12 hashtags — heavy tagging, which correlates with aggregator accounts more than with original creators.",
+        "[moderate] an 11-30 word caption + comedy content → 1.30x more likely to reach the week's top quartile (120 clips, 32% hit rate vs a 25% base rate; 95% CI 25-41%; q=0.029 across 86 tested)"
+      ],
+      "evidence": [
+        {
+          "rule": "an 11-30 word caption + comedy content → 1.30x more likely to reach the week's top quartile (120 clips, 32% hit rate vs a 25% base rate; 95% CI 25-41%; q=0.029 across 86 tested)",
+          "lift": 1.2962355212355212,
+          "n": 120,
+          "confidence": "moderate",
+          "attributes": [
+            "caption:caption_medium_11_30w",
+            "topic:comedy"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "081c45fb7107fa8b",
+      "rank": 3,
+      "vvs": 6.2699,
+      "title": "😯 కాలీఫ్లవర్ తో చాలా జాగ్రత్తగా ఉండండి! #shorts #viral",
+      "creator": "D Facts Telugu",
+      "published_at": "2026-12-07T08:56:37+00:00",
+      "duration_s": 27.0,
+      "views": 3929501,
+      "measurement_basis": "views",
+      "reach_tier": "unrated",
+      "reach_percentile": null,
+      "instagram_native": false,
+      "discovered_via": null,
+      "likes": 36092,
+      "comments": 115,
+      "shares": 0,
+      "views_per_hour": 417061.3,
+      "platforms": [
+        "youtube"
+      ],
+      "breadth": 1,
+      "urls": {
+        "youtube": "https://www.youtube.com/shorts/3YSXRVl2LJ4"
+      },
+      "instagram_url": null,
+      "instagram_embed": null,
+      "thumbnail": "https://i.ytimg.com/vi/3YSXRVl2LJ4/hqdefault.jpg",
+      "regions": [
+        "ID"
+      ],
+      "tags": {
+        "hooks": [
+          "trend_ride"
+        ],
+        "primary_hook": "trend_ride",
+        "topic": "uncategorised",
+        "duration_s": 27.0,
+        "duration_bucket": "mid_15_30s",
+        "platforms": [
+          "youtube"
+        ],
+        "regions": [
+          "ID"
+        ],
+        "region_count": 1,
+        "creator": "D Facts Telugu",
+        "has_instagram_mirror": false,
+        "caption_words": 8,
+        "caption_len_bucket": "caption_short_1_10w",
+        "hashtag_count": 2,
+        "hashtag_bucket": "tags_1_3",
+        "emoji_count": 1,
+        "has_emoji": true,
+        "has_question": false,
+        "has_cta": false,
+        "ctas": [],
+        "has_number_in_hook": false,
+        "all_caps_words": 0,
+        "entities": [],
+        "reach_tier": "unrated",
+        "reach_percentile": null
+      },
+      "score_breakdown": {
+        "magnitude": 0.207,
+        "velocity": 2.006,
+        "acceleration": 0.771,
+        "breadth": 0.0,
+        "engagement_quality": -0.312,
+        "share_ratio": 0.0,
+        "topic_momentum": 0.0,
+        "recency": 3.5
+      },
+      "score_explanation": [
+        "boosted by views accumulated per hour since posting (+3.21)",
+        "boosted by posted very recently in the window (+2.10)",
+        "boosted by its view rate was still climbing at last check (+1.00)",
+        "held back by unusually high comments-per-view (-0.25)"
+      ],
+      "why_it_worked": [
+        "Opens on a 'trend ride' hook: \"😯 కాలీఫ్లవర్ తో చాలా జాగ్రత్తగా ఉండండి!\"",
+        "No detectable topic spike behind it — the performance came from execution, which is the more repeatable kind.",
+        "[strong] a caption under 10 words + a trend ride hook → 1.09x more likely to reach the week's top quartile (272 clips, 27% hit rate vs a 25% base rate; 95% CI 22-33%; q=0.004 across 86 tested)"
+      ],
+      "evidence": [
+        {
+          "rule": "a caption under 10 words + a trend ride hook → 1.09x more likely to reach the week's top quartile (272 clips, 27% hit rate vs a 25% base rate; 95% CI 22-33%; q=0.004 across 86 tested)",
+          "lift": 1.0850840336134453,
+          "n": 272,
+          "confidence": "strong",
+          "attributes": [
+            "caption:caption_short_1_10w",
+            "hook:trend_ride"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "8a89b4866e561d17",
+      "rank": 4,
+      "vvs": 6.1754,
+      "title": "\"An Indian woman learns English.\"☠️🔥 | English Vinglish | #trending     #shorts",
+      "creator": "sona music 2.o",
+      "published_at": "2026-12-03T14:57:08+00:00",
+      "duration_s": 176.0,
+      "views": 12784757,
+      "measurement_basis": "views",
+      "reach_tier": "unrated",
+      "reach_percentile": null,
+      "instagram_native": false,
+      "discovered_via": null,
+      "likes": 515895,
+      "comments": 1695,
+      "shares": 0,
+      "views_per_hour": 128601.4,
+      "platforms": [
+        "youtube"
+      ],
+      "breadth": 1,
+      "urls": {
+        "youtube": "https://www.youtube.com/shorts/oSHgl7Cwai4"
+      },
+      "instagram_url": null,
+      "instagram_embed": null,
+      "thumbnail": "https://i.ytimg.com/vi/oSHgl7Cwai4/hqdefault.jpg",
+      "regions": [
+        "ID"
+      ],
+      "tags": {
+        "hooks": [
+          "trend_ride"
+        ],
+        "primary_hook": "trend_ride",
+        "topic": "music_dance",
+        "duration_s": 176.0,
+        "duration_bucket": "extended_60s_plus",
+        "platforms": [
+          "youtube"
+        ],
+        "regions": [
+          "ID"
+        ],
+        "region_count": 1,
+        "creator": "sona music 2.o",
+        "has_instagram_mirror": false,
+        "caption_words": 77,
+        "caption_len_bucket": "caption_long_30w_plus",
+        "hashtag_count": 2,
+        "hashtag_bucket": "tags_1_3",
+        "emoji_count": 7,
+        "has_emoji": true,
+        "has_question": false,
+        "has_cta": true,
+        "ctas": [
+          "comment"
+        ],
+        "has_number_in_hook": false,
+        "all_caps_words": 0,
+        "entities": [
+          "English Vinglish",
+          "Indian",
+          "English"
+        ],
+        "reach_tier": "unrated",
+        "reach_percentile": null
+      },
+      "score_breakdown": {
+        "magnitude": 1.154,
+        "velocity": 1.122,
+        "acceleration": 0.766,
+        "breadth": 0.0,
+        "engagement_quality": 2.695,
+        "share_ratio": 0.0,
+        "topic_momentum": 0.0,
+        "recency": 0.124
+      },
+      "score_explanation": [
+        "boosted by unusually high comments-per-view (+2.16)",
+        "boosted by views accumulated per hour since posting (+1.79)",
+        "boosted by sheer view count (+1.15)",
+        "boosted by its view rate was still climbing at last check (+1.00)"
+      ],
+      "why_it_worked": [
+        "176s runtime — long for short-form, so it held attention on content rather than on loop mechanics.",
+        "Opens on a 'trend ride' hook: \"\"An Indian woman learns English.\"☠️🔥 | English Vinglish |\"",
+        "4,075 weighted engagements per 100k views — well above typical, meaning people argued about it, not just watched.",
+        "No detectable topic spike behind it — the performance came from execution, which is the more repeatable kind.",
+        "[strong] an emoji in the caption + a runtime over 60s → 1.28x more likely to reach the week's top quartile (203 clips, 32% hit rate vs a 25% base rate; 95% CI 26-39%; q=0.003 across 86 tested)",
+        "[strong] a runtime over 60s → 1.23x more likely to reach the week's top quartile (332 clips, 31% hit rate vs a 25% base rate; 95% CI 26-36%; q=0.003 across 86 tested)"
+      ],
+      "evidence": [
+        {
+          "rule": "an emoji in the caption + a runtime over 60s → 1.28x more likely to reach the week's top quartile (203 clips, 32% hit rate vs a 25% base rate; 95% CI 26-39%; q=0.003 across 86 tested)",
+          "lift": 1.2770793312665234,
+          "n": 203,
+          "confidence": "strong",
+          "attributes": [
+            "caption:has_emoji",
+            "duration:extended_60s_plus"
+          ]
+        },
+        {
+          "rule": "a runtime over 60s → 1.23x more likely to reach the week's top quartile (332 clips, 31% hit rate vs a 25% base rate; 95% CI 26-36%; q=0.003 across 86 tested)",
+          "lift": 1.2253570265618459,
+          "n": 332,
+          "confidence": "strong",
+          "attributes": [
+            "duration:extended_60s_plus"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "de1a3231d6e0370c",
+      "rank": 5,
+      "vvs": 5.1974,
+      "title": "Kya mera Roka hone wala hai🫣 | Anju Mor | #ytshorts #shorts #trending #rokaday",
+      "creator": "Anju Mor Vlogs",
+      "published_at": "2026-12-05T13:46:27+00:00",
+      "duration_s": 67.0,
+      "views": 4738304,
+      "measurement_basis": "views",
+      "reach_tier": "unrated",
+      "reach_percentile": null,
+      "instagram_native": false,
+      "discovered_via": null,
+      "likes": 147176,
+      "comments": 459,
+      "shares": 0,
+      "views_per_hour": 90095.8,
+      "platforms": [
+        "youtube"
+      ],
+      "breadth": 1,
+      "urls": {
+        "youtube": "https://www.youtube.com/shorts/ce_QI0z7ZCM"
+      },
+      "instagram_url": null,
+      "instagram_embed": null,
+      "thumbnail": "https://i.ytimg.com/vi/ce_QI0z7ZCM/hqdefault.jpg",
+      "regions": [
+        "ID"
+      ],
+      "tags": {
+        "hooks": [
+          "trend_ride"
+        ],
+        "primary_hook": "trend_ride",
+        "topic": "uncategorised",
+        "duration_s": 67.0,
+        "duration_bucket": "extended_60s_plus",
+        "platforms": [
+          "youtube"
+        ],
+        "regions": [
+          "ID"
+        ],
+        "region_count": 1,
+        "creator": "Anju Mor Vlogs",
+        "has_instagram_mirror": false,
+        "caption_words": 14,
+        "caption_len_bucket": "caption_medium_11_30w",
+        "hashtag_count": 4,
+        "hashtag_bucket": "tags_4_10",
+        "emoji_count": 1,
+        "has_emoji": true,
+        "has_question": false,
+        "has_cta": false,
+        "ctas": [],
+        "has_number_in_hook": false,
+        "all_caps_words": 0,
+        "entities": [
+          "Kya",
+          "Roka",
+          "Anju Mor"
+        ],
+        "reach_tier": "unrated",
+        "reach_percentile": null
+      },
+      "score_breakdown": {
+        "magnitude": 0.358,
+        "velocity": 0.854,
+        "acceleration": 0.771,
+        "breadth": 0.0,
+        "engagement_quality": 1.797,
+        "share_ratio": 0.0,
+        "topic_momentum": 0.0,
+        "recency": 1.721
+      },
+      "score_explanation": [
+        "boosted by unusually high comments-per-view (+1.44)",
+        "boosted by views accumulated per hour since posting (+1.37)",
+        "boosted by posted very recently in the window (+1.03)",
+        "boosted by its view rate was still climbing at last check (+1.00)"
+      ],
+      "why_it_worked": [
+        "67s runtime — long for short-form, so it held attention on content rather than on loop mechanics.",
+        "Opens on a 'trend ride' hook: \"Kya mera Roka hone wala hai🫣 | Anju Mor |\"",
+        "No detectable topic spike behind it — the performance came from execution, which is the more repeatable kind.",
+        "[moderate] an 11-30 word caption + a runtime over 60s → 1.28x more likely to reach the week's top quartile (103 clips, 32% hit rate vs a 25% base rate; 95% CI 24-42%; q=0.013 across 86 tested)",
+        "[strong] an emoji in the caption + a runtime over 60s → 1.28x more likely to reach the week's top quartile (203 clips, 32% hit rate vs a 25% base rate; 95% CI 26-39%; q=0.003 across 86 tested)",
+        "[strong] a runtime over 60s → 1.23x more likely to reach the week's top quartile (332 clips, 31% hit rate vs a 25% base rate; 95% CI 26-36%; q=0.003 across 86 tested)",
+        "[moderate] an 11-30 word caption + an emoji in the caption → 1.17x more likely to reach the week's top quartile (221 clips, 29% hit rate vs a 25% base rate; 95% CI 24-36%; q=0.013 across 86 tested)"
+      ],
+      "evidence": [
+        {
+          "rule": "an 11-30 word caption + a runtime over 60s → 1.28x more likely to reach the week's top quartile (103 clips, 32% hit rate vs a 25% base rate; 95% CI 24-42%; q=0.013 across 86 tested)",
+          "lift": 1.2778423360947635,
+          "n": 103,
+          "confidence": "moderate",
+          "attributes": [
+            "caption:caption_medium_11_30w",
+            "duration:extended_60s_plus"
+          ]
+        },
+        {
+          "rule": "an emoji in the caption + a runtime over 60s → 1.28x more likely to reach the week's top quartile (203 clips, 32% hit rate vs a 25% base rate; 95% CI 26-39%; q=0.003 across 86 tested)",
+          "lift": 1.2770793312665234,
+          "n": 203,
+          "confidence": "strong",
+          "attributes": [
+            "caption:has_emoji",
+            "duration:extended_60s_plus"
+          ]
+        },
+        {
+          "rule": "a runtime over 60s → 1.23x more likely to reach the week's top quartile (332 clips, 31% hit rate vs a 25% base rate; 95% CI 26-36%; q=0.003 across 86 tested)",
+          "lift": 1.2253570265618459,
+          "n": 332,
+          "confidence": "strong",
+          "attributes": [
+            "duration:extended_60s_plus"
+          ]
+        },
+        {
+          "rule": "an 11-30 word caption + an emoji in the caption → 1.17x more likely to reach the week's top quartile (221 clips, 29% hit rate vs a 25% base rate; 95% CI 24-36%; q=0.013 across 86 tested)",
+          "lift": 1.1730638201226438,
+          "n": 221,
+          "confidence": "moderate",
+          "attributes": [
+            "caption:caption_medium_11_30w",
+            "caption:has_emoji"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "5325751507db4669",
+      "rank": 6,
+      "vvs": 5.0728,
+      "title": "ஊருக்குள் வந்த புலியை புடிச்சிட்டாங்க 😂 #panamatta #comedy #funny #reels",
+      "creator": "Pana Matta",
+      "published_at": "2026-12-06T05:26:45+00:00",
+      "duration_s": 162.0,
+      "views": 4122120,
+      "measurement_basis": "views",
+      "reach_tier": "unrated",
+      "reach_percentile": null,
+      "instagram_native": false,
+      "discovered_via": null,
+      "likes": 89267,
+      "comments": 188,
+      "shares": 0,
+      "views_per_hour": 111649.4,
+      "platforms": [
+        "youtube"
+      ],
+      "breadth": 1,
+      "urls": {
+        "youtube": "https://www.youtube.com/shorts/Z3cZLgUjwdM"
+      },
+      "instagram_url": null,
+      "instagram_embed": null,
+      "thumbnail": "https://i.ytimg.com/vi/Z3cZLgUjwdM/hqdefault.jpg",
+      "regions": [
+        "GB"
+      ],
+      "tags": {
+        "hooks": [
+          "none_detected"
+        ],
+        "primary_hook": "none_detected",
+        "topic": "comedy",
+        "duration_s": 162.0,
+        "duration_bucket": "extended_60s_plus",
+        "platforms": [
+          "youtube"
+        ],
+        "regions": [
+          "GB"
+        ],
+        "region_count": 1,
+        "creator": "Pana Matta",
+        "has_instagram_mirror": false,
+        "caption_words": 9,
+        "caption_len_bucket": "caption_short_1_10w",
+        "hashtag_count": 4,
+        "hashtag_bucket": "tags_4_10",
+        "emoji_count": 1,
+        "has_emoji": true,
+        "has_question": false,
+        "has_cta": false,
+        "ctas": [],
+        "has_number_in_hook": false,
+        "all_caps_words": 0,
+        "entities": [
+          "panamatta",
+          "comedy",
+          "funny"
+        ],
+        "reach_tier": "unrated",
+        "reach_percentile": null
+      },
+      "score_breakdown": {
+        "magnitude": 0.246,
+        "velocity": 1.015,
+        "acceleration": 0.771,
+        "breadth": 0.0,
+        "engagement_quality": 0.884,
+        "share_ratio": 0.0,
+        "topic_momentum": 0.0,
+        "recency": 2.488
+      },
+      "score_explanation": [
+        "boosted by views accumulated per hour since posting (+1.62)",
+        "boosted by posted very recently in the window (+1.49)",
+        "boosted by its view rate was still climbing at last check (+1.00)",
+        "boosted by unusually high comments-per-view (+0.71)"
+      ],
+      "why_it_worked": [
+        "162s runtime — long for short-form, so it held attention on content rather than on loop mechanics.",
+        "No detectable topic spike behind it — the performance came from execution, which is the more repeatable kind.",
+        "[strong] a caption under 10 words + a runtime over 60s → 1.33x more likely to reach the week's top quartile (126 clips, 33% hit rate vs a 25% base rate; 95% CI 26-42%; q=0.003 across 86 tested)",
+        "[strong] an emoji in the caption + a runtime over 60s → 1.28x more likely to reach the week's top quartile (203 clips, 32% hit rate vs a 25% base rate; 95% CI 26-39%; q=0.003 across 86 tested)",
+        "[strong] a runtime over 60s → 1.23x more likely to reach the week's top quartile (332 clips, 31% hit rate vs a 25% base rate; 95% CI 26-36%; q=0.003 across 86 tested)",
+        "[moderate] a caption under 10 words + comedy content → 1.04x more likely to reach the week's top quartile (115 clips, 26% hit rate vs a 25% base rate; 95% CI 19-35%; q=0.013 across 86 tested)"
+      ],
+      "evidence": [
+        {
+          "rule": "a caption under 10 words + a runtime over 60s → 1.33x more likely to reach the week's top quartile (126 clips, 33% hit rate vs a 25% base rate; 95% CI 26-42%; q=0.003 across 86 tested)",
+          "lift": 1.3294723294723294,
+          "n": 126,
+          "confidence": "strong",
+          "attributes": [
+            "caption:caption_short_1_10w",
+            "duration:extended_60s_plus"
+          ]
+        },
+        {
+          "rule": "an emoji in the caption + a runtime over 60s → 1.28x more likely to reach the week's top quartile (203 clips, 32% hit rate vs a 25% base rate; 95% CI 26-39%; q=0.003 across 86 tested)",
+          "lift": 1.2770793312665234,
+          "n": 203,
+          "confidence": "strong",
+          "attributes": [
+            "caption:has_emoji",
+            "duration:extended_60s_plus"
+          ]
+        },
+        {
+          "rule": "a runtime over 60s → 1.23x more likely to reach the week's top quartile (332 clips, 31% hit rate vs a 25% base rate; 95% CI 26-36%; q=0.003 across 86 tested)",
+          "lift": 1.2253570265618459,
+          "n": 332,
+          "confidence": "strong",
+          "attributes": [
+            "duration:extended_60s_plus"
+          ]
+        },
+        {
+          "rule": "a caption under 10 words + comedy content → 1.04x more likely to reach the week's top quartile (115 clips, 26% hit rate vs a 25% base rate; 95% CI 19-35%; q=0.013 across 86 tested)",
+          "lift": 1.040456605673997,
+          "n": 115,
+          "confidence": "moderate",
+          "attributes": [
+            "caption:caption_short_1_10w",
+            "topic:comedy"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "6f5ea80141a8be25",
+      "rank": 7,
+      "vvs": 4.9974,
+      "title": "Order chlati h mere upr😒 #funny #comedyvidoes #explorepage #comedy #reels #shorts",
+      "creator": "Paras valecha",
+      "published_at": "2026-12-07T06:36:00+00:00",
+      "duration_s": 14.0,
+      "views": 1891807,
+      "measurement_basis": "views",
+      "reach_tier": "unrated",
+      "reach_percentile": null,
+      "instagram_native": false,
+      "discovered_via": null,
+      "likes": 28557,
+      "comments": 128,
+      "shares": 0,
+      "views_per_hour": 160795.0,
+      "platforms": [
+        "youtube"
+      ],
+      "breadth": 1,
+      "urls": {
+        "youtube": "https://www.youtube.com/shorts/bYtSfF7KNR4"
+      },
+      "instagram_url": null,
+      "instagram_embed": null,
+      "thumbnail": "https://i.ytimg.com/vi/bYtSfF7KNR4/hqdefault.jpg",
+      "regions": [
+        "ID"
+      ],
+      "tags": {
+        "hooks": [
+          "none_detected"
+        ],
+        "primary_hook": "none_detected",
+        "topic": "comedy",
+        "duration_s": 14.0,
+        "duration_bucket": "short_7_15s",
+        "platforms": [
+          "youtube"
+        ],
+        "regions": [
+          "ID"
+        ],
+        "region_count": 1,
+        "creator": "Paras valecha",
+        "has_instagram_mirror": false,
+        "caption_words": 11,
+        "caption_len_bucket": "caption_medium_11_30w",
+        "hashtag_count": 6,
+        "hashtag_bucket": "tags_4_10",
+        "emoji_count": 1,
+        "has_emoji": true,
+        "has_question": false,
+        "has_cta": false,
+        "ctas": [],
+        "has_number_in_hook": false,
+        "all_caps_words": 0,
+        "entities": [
+          "Order"
+        ],
+        "reach_tier": "unrated",
+        "reach_percentile": null
+      },
+      "score_breakdown": {
+        "magnitude": -0.379,
+        "velocity": 1.289,
+        "acceleration": 0.771,
+        "breadth": 0.0,
+        "engagement_quality": 0.264,
+        "share_ratio": 0.0,
+        "topic_momentum": 0.0,
+        "recency": 3.5
+      },
+      "score_explanation": [
+        "boosted by posted very recently in the window (+2.10)",
+        "boosted by views accumulated per hour since posting (+2.06)",
+        "boosted by its view rate was still climbing at last check (+1.00)",
+        "held back by sheer view count (-0.38)"
+      ],
+      "why_it_worked": [
+        "No detectable topic spike behind it — the performance came from execution, which is the more repeatable kind.",
+        "[moderate] an 11-30 word caption + comedy content → 1.30x more likely to reach the week's top quartile (120 clips, 32% hit rate vs a 25% base rate; 95% CI 25-41%; q=0.029 across 86 tested)",
+        "[moderate] an 11-30 word caption + an emoji in the caption → 1.17x more likely to reach the week's top quartile (221 clips, 29% hit rate vs a 25% base rate; 95% CI 24-36%; q=0.013 across 86 tested)"
+      ],
+      "evidence": [
+        {
+          "rule": "an 11-30 word caption + comedy content → 1.30x more likely to reach the week's top quartile (120 clips, 32% hit rate vs a 25% base rate; 95% CI 25-41%; q=0.029 across 86 tested)",
+          "lift": 1.2962355212355212,
+          "n": 120,
+          "confidence": "moderate",
+          "attributes": [
+            "caption:caption_medium_11_30w",
+            "topic:comedy"
+          ]
+        },
+        {
+          "rule": "an 11-30 word caption + an emoji in the caption → 1.17x more likely to reach the week's top quartile (221 clips, 29% hit rate vs a 25% base rate; 95% CI 24-36%; q=0.013 across 86 tested)",
+          "lift": 1.1730638201226438,
+          "n": 221,
+          "confidence": "moderate",
+          "attributes": [
+            "caption:caption_medium_11_30w",
+            "caption:has_emoji"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "8dc7b8fef3447c71",
+      "rank": 8,
+      "vvs": 4.9869,
+      "title": "Wife Destroyed His GTA 6 Gaming Setup! 😂🎮 #shorts#viral#trending",
+      "creator": "𝐕𝐞𝐧𝐮 ",
+      "published_at": "2026-12-05T01:45:29+00:00",
+      "duration_s": 16.0,
+      "views": 13086386,
+      "measurement_basis": "views",
+      "reach_tier": "unrated",
+      "reach_percentile": null,
+      "instagram_native": false,
+      "discovered_via": null,
+      "likes": 113388,
+      "comments": 1863,
+      "shares": 0,
+      "views_per_hour": 202550.6,
+      "platforms": [
+        "youtube"
+      ],
+      "breadth": 1,
+      "urls": {
+        "youtube": "https://www.youtube.com/shorts/HjasMXU62jk"
+      },
+      "instagram_url": null,
+      "instagram_embed": null,
+      "thumbnail": "https://i.ytimg.com/vi/HjasMXU62jk/hqdefault.jpg",
+      "regions": [
+        "ID"
+      ],
+      "tags": {
+        "hooks": [
+          "trend_ride"
+        ],
+        "primary_hook": "trend_ride",
+        "topic": "comedy",
+        "duration_s": 16.0,
+        "duration_bucket": "mid_15_30s",
+        "platforms": [
+          "youtube"
+        ],
+        "regions": [
+          "ID"
+        ],
+        "region_count": 1,
+        "creator": "𝐕𝐞𝐧𝐮 ",
+        "has_instagram_mirror": false,
+        "caption_words": 267,
+        "caption_len_bucket": "caption_long_30w_plus",
+        "hashtag_count": 25,
+        "hashtag_bucket": "tags_11_plus",
+        "emoji_count": 4,
+        "has_emoji": true,
+        "has_question": false,
+        "has_cta": true,
+        "ctas": [
+          "comment"
+        ],
+        "has_number_in_hook": true,
+        "all_caps_words": 1,
+        "entities": [
+          "Wife Destroyed His",
+          "Gaming Setup",
+          "Would"
+        ],
+        "reach_tier": "unrated",
+        "reach_percentile": null
+      },
+      "score_breakdown": {
+        "magnitude": 1.173,
+        "velocity": 1.463,
+        "acceleration": 0.771,
+        "breadth": 0.0,
+        "engagement_quality": -0.329,
+        "share_ratio": 0.0,
+        "topic_momentum": 0.0,
+        "recency": 1.223
+      },
+      "score_explanation": [
+        "boosted by views accumulated per hour since posting (+2.34)",
+        "boosted by sheer view count (+1.17)",
+        "boosted by its view rate was still climbing at last check (+1.00)",
+        "boosted by posted very recently in the window (+0.73)"
+      ],
+      "why_it_worked": [
+        "Opens on a 'trend ride' hook: \"Wife Destroyed His GTA 6 Gaming Setup!\"",
+        "No detectable topic spike behind it — the performance came from execution, which is the more repeatable kind.",
+        "25 hashtags — heavy tagging, which correlates with aggregator accounts more than with original creators."
+      ],
+      "evidence": []
+    },
+    {
+      "cluster_id": "cf89a53271eb1132",
+      "rank": 9,
+      "vvs": 4.9025,
+      "title": "Simran become a doctor📈🩺|Simran Makhija| #shorts #school #schoollife #comedy #funny #sad #viral",
+      "creator": "Simran Makhija",
+      "published_at": "2026-12-06T00:30:24+00:00",
+      "duration_s": 67.0,
+      "views": 7295902,
+      "measurement_basis": "views",
+      "reach_tier": "unrated",
+      "reach_percentile": null,
+      "instagram_native": false,
+      "discovered_via": null,
+      "likes": 62280,
+      "comments": 103,
+      "shares": 0,
+      "views_per_hour": 174297.8,
+      "platforms": [
+        "youtube"
+      ],
+      "breadth": 1,
+      "urls": {
+        "youtube": "https://www.youtube.com/shorts/hSgUSXSUpYo"
+      },
+      "instagram_url": null,
+      "instagram_embed": null,
+      "thumbnail": "https://i.ytimg.com/vi/hSgUSXSUpYo/hqdefault.jpg",
+      "regions": [
+        "ID"
+      ],
+      "tags": {
+        "hooks": [
+          "trend_ride"
+        ],
+        "primary_hook": "trend_ride",
+        "topic": "comedy",
+        "duration_s": 67.0,
+        "duration_bucket": "extended_60s_plus",
+        "platforms": [
+          "youtube"
+        ],
+        "regions": [
+          "ID"
+        ],
+        "region_count": 1,
+        "creator": "Simran Makhija",
+        "has_instagram_mirror": false,
+        "caption_words": 3,
+        "caption_len_bucket": "caption_short_1_10w",
+        "hashtag_count": 0,
+        "hashtag_bucket": "tags_0",
+        "emoji_count": 1,
+        "has_emoji": true,
+        "has_question": false,
+        "has_cta": false,
+        "ctas": [],
+        "has_number_in_hook": false,
+        "all_caps_words": 0,
+        "entities": [
+          "Simran",
+          "Simran Makhija"
+        ],
+        "reach_tier": "unrated",
+        "reach_percentile": null
+      },
+      "score_breakdown": {
+        "magnitude": 0.704,
+        "velocity": 1.35,
+        "acceleration": 0.771,
+        "breadth": 0.0,
+        "engagement_quality": -0.378,
+        "share_ratio": 0.0,
+        "topic_momentum": 0.0,
+        "recency": 2.23
+      },
+      "score_explanation": [
+        "boosted by views accumulated per hour since posting (+2.16)",
+        "boosted by posted very recently in the window (+1.34)",
+        "boosted by its view rate was still climbing at last check (+1.00)",
+        "boosted by sheer view count (+0.70)"
+      ],
+      "why_it_worked": [
+        "67s runtime — long for short-form, so it held attention on content rather than on loop mechanics.",
+        "Opens on a 'trend ride' hook: \"Simran become a doctor📈🩺|Simran Makhija|\"",
+        "No detectable topic spike behind it — the performance came from execution, which is the more repeatable kind.",
+        "Zero hashtags — distribution came from the ranker, not from tags.",
+        "[strong] a caption under 10 words + a runtime over 60s → 1.33x more likely to reach the week's top quartile (126 clips, 33% hit rate vs a 25% base rate; 95% CI 26-42%; q=0.003 across 86 tested)",
+        "[strong] an emoji in the caption + a runtime over 60s → 1.28x more likely to reach the week's top quartile (203 clips, 32% hit rate vs a 25% base rate; 95% CI 26-39%; q=0.003 across 86 tested)",
+        "[strong] a runtime over 60s → 1.23x more likely to reach the week's top quartile (332 clips, 31% hit rate vs a 25% base rate; 95% CI 26-36%; q=0.003 across 86 tested)",
+        "[strong] a caption under 10 words + a trend ride hook → 1.09x more likely to reach the week's top quartile (272 clips, 27% hit rate vs a 25% base rate; 95% CI 22-33%; q=0.004 across 86 tested)",
+        "[moderate] a caption under 10 words + comedy content → 1.04x more likely to reach the week's top quartile (115 clips, 26% hit rate vs a 25% base rate; 95% CI 19-35%; q=0.013 across 86 tested)"
+      ],
+      "evidence": [
+        {
+          "rule": "a caption under 10 words + a runtime over 60s → 1.33x more likely to reach the week's top quartile (126 clips, 33% hit rate vs a 25% base rate; 95% CI 26-42%; q=0.003 across 86 tested)",
+          "lift": 1.3294723294723294,
+          "n": 126,
+          "confidence": "strong",
+          "attributes": [
+            "caption:caption_short_1_10w",
+            "duration:extended_60s_plus"
+          ]
+        },
+        {
+          "rule": "an emoji in the caption + a runtime over 60s → 1.28x more likely to reach the week's top quartile (203 clips, 32% hit rate vs a 25% base rate; 95% CI 26-39%; q=0.003 across 86 tested)",
+          "lift": 1.2770793312665234,
+          "n": 203,
+          "confidence": "strong",
+          "attributes": [
+            "caption:has_emoji",
+            "duration:extended_60s_plus"
+          ]
+        },
+        {
+          "rule": "a runtime over 60s → 1.23x more likely to reach the week's top quartile (332 clips, 31% hit rate vs a 25% base rate; 95% CI 26-36%; q=0.003 across 86 tested)",
+          "lift": 1.2253570265618459,
+          "n": 332,
+          "confidence": "strong",
+          "attributes": [
+            "duration:extended_60s_plus"
+          ]
+        },
+        {
+          "rule": "a caption under 10 words + a trend ride hook → 1.09x more likely to reach the week's top quartile (272 clips, 27% hit rate vs a 25% base rate; 95% CI 22-33%; q=0.004 across 86 tested)",
+          "lift": 1.0850840336134453,
+          "n": 272,
+          "confidence": "strong",
+          "attributes": [
+            "caption:caption_short_1_10w",
+            "hook:trend_ride"
+          ]
+        },
+        {
+          "rule": "a caption under 10 words + comedy content → 1.04x more likely to reach the week's top quartile (115 clips, 26% hit rate vs a 25% base rate; 95% CI 19-35%; q=0.013 across 86 tested)",
+          "lift": 1.040456605673997,
+          "n": 115,
+          "confidence": "moderate",
+          "attributes": [
+            "caption:caption_short_1_10w",
+            "topic:comedy"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "8f5ecd97ac8eb706",
+      "rank": 10,
+      "vvs": 4.4859,
+      "title": "Lekin sabko kyu toda? 🍎 #reels",
+      "creator": "Anshul Jeet",
+      "published_at": "2026-12-04T16:33:19+00:00",
+      "duration_s": 58.0,
+      "views": 17735151,
+      "measurement_basis": "views",
+      "reach_tier": "unrated",
+      "reach_percentile": null,
+      "instagram_native": false,
+      "discovered_via": null,
+      "likes": 149804,
+      "comments": 135,
+      "shares": 0,
+      "views_per_hour": 240281.0,
+      "platforms": [
+        "youtube"
+      ],
+      "breadth": 1,
+      "urls": {
+        "youtube": "https://www.youtube.com/shorts/CiKUzRF7VNs"
+      },
+      "instagram_url": null,
+      "instagram_embed": null,
+      "thumbnail": "https://i.ytimg.com/vi/CiKUzRF7VNs/hqdefault.jpg",
+      "regions": [
+        "ID"
+      ],
+      "tags": {
+        "hooks": [
+          "question"
+        ],
+        "primary_hook": "question",
+        "topic": "uncategorised",
+        "duration_s": 58.0,
+        "duration_bucket": "long_30_60s",
+        "platforms": [
+          "youtube"
+        ],
+        "regions": [
+          "ID"
+        ],
+        "region_count": 1,
+        "creator": "Anshul Jeet",
+        "has_instagram_mirror": false,
+        "caption_words": 6,
+        "caption_len_bucket": "caption_short_1_10w",
+        "hashtag_count": 1,
+        "hashtag_bucket": "tags_1_3",
+        "emoji_count": 1,
+        "has_emoji": true,
+        "has_question": true,
+        "has_cta": false,
+        "ctas": [],
+        "has_number_in_hook": false,
+        "all_caps_words": 0,
+        "entities": [
+          "Lekin"
+        ],
+        "reach_tier": "unrated",
+        "reach_percentile": null
+      },
+      "score_breakdown": {
+        "magnitude": 1.417,
+        "velocity": 1.591,
+        "acceleration": 0.232,
+        "breadth": 0.0,
+        "engagement_quality": -0.389,
+        "share_ratio": 0.0,
+        "topic_momentum": 0.0,
+        "recency": 0.887
+      },
+      "score_explanation": [
+        "boosted by views accumulated per hour since posting (+2.55)",
+        "boosted by sheer view count (+1.42)",
+        "boosted by posted very recently in the window (+0.53)",
+        "held back by unusually high comments-per-view (-0.31)"
+      ],
+      "why_it_worked": [
+        "58s runtime — long for short-form, so it held attention on content rather than on loop mechanics.",
+        "Opens on a 'question' hook: \"Lekin sabko kyu toda?\"",
+        "No detectable topic spike behind it — the performance came from execution, which is the more repeatable kind."
+      ],
+      "evidence": []
+    }
+  ],
+  "patterns": [
+    {
+      "rule": "4-10 hashtags + a secondary trend ride angle → 1.37x more likely to reach the week's top quartile (67 clips, 34% hit rate vs a 25% base rate; 95% CI 24-46%; q=0.005 across 86 tested)",
+      "antecedent": [
+        "hashtags:tags_4_10",
+        "hook_secondary:trend_ride"
+      ],
+      "lift": 1.369,
+      "superiority": 0.623,
+      "support": 0.065,
+      "confidence_pct": 34.3,
+      "confidence_ci": [
+        0.241,
+        0.463
+      ],
+      "n": 67,
+      "q_value": 0.0055,
+      "tested": 86,
+      "weeks_pooled": 4,
+      "pool_size": 1033,
+      "strength": "strong"
+    },
+    {
+      "rule": "a caption under 10 words + a runtime over 60s → 1.33x more likely to reach the week's top quartile (126 clips, 33% hit rate vs a 25% base rate; 95% CI 26-42%; q=0.003 across 86 tested)",
+      "antecedent": [
+        "caption:caption_short_1_10w",
+        "duration:extended_60s_plus"
+      ],
+      "lift": 1.329,
+      "superiority": 0.599,
+      "support": 0.122,
+      "confidence_pct": 33.3,
+      "confidence_ci": [
+        0.257,
+        0.419
+      ],
+      "n": 126,
+      "q_value": 0.0033,
+      "tested": 86,
+      "weeks_pooled": 4,
+      "pool_size": 1033,
+      "strength": "strong"
+    },
+    {
+      "rule": "zero hashtags + a trend ride hook → 1.03x more likely to reach the week's top quartile (58 clips, 26% hit rate vs a 25% base rate; 95% CI 16-38%; q=0.029 across 86 tested)",
+      "antecedent": [
+        "hashtags:tags_0",
+        "hook:trend_ride"
+      ],
+      "lift": 1.031,
+      "superiority": 0.598,
+      "support": 0.056,
+      "confidence_pct": 25.9,
+      "confidence_ci": [
+        0.163,
+        0.384
+      ],
+      "n": 58,
+      "q_value": 0.0286,
+      "tested": 86,
+      "weeks_pooled": 4,
+      "pool_size": 1033,
+      "strength": "moderate"
+    },
+    {
+      "rule": "an 11-30 word caption + a 30-60s runtime → 1.55x more likely to reach the week's top quartile (77 clips, 39% hit rate vs a 25% base rate; 95% CI 29-50%; q=0.021 across 86 tested)",
+      "antecedent": [
+        "caption:caption_medium_11_30w",
+        "duration:long_30_60s"
+      ],
+      "lift": 1.554,
+      "superiority": 0.591,
+      "support": 0.075,
+      "confidence_pct": 39.0,
+      "confidence_ci": [
+        0.288,
+        0.501
+      ],
+      "n": 77,
+      "q_value": 0.0213,
+      "tested": 86,
+      "weeks_pooled": 4,
+      "pool_size": 1033,
+      "strength": "moderate"
+    },
+    {
+      "rule": "an emoji in the caption + a runtime over 60s → 1.28x more likely to reach the week's top quartile (203 clips, 32% hit rate vs a 25% base rate; 95% CI 26-39%; q=0.003 across 86 tested)",
+      "antecedent": [
+        "caption:has_emoji",
+        "duration:extended_60s_plus"
+      ],
+      "lift": 1.277,
+      "superiority": 0.589,
+      "support": 0.197,
+      "confidence_pct": 32.0,
+      "confidence_ci": [
+        0.26,
+        0.387
+      ],
+      "n": 203,
+      "q_value": 0.0026,
+      "tested": 86,
+      "weeks_pooled": 4,
+      "pool_size": 1033,
+      "strength": "strong"
+    },
+    {
+      "rule": "an 11-30 word caption + a runtime over 60s → 1.28x more likely to reach the week's top quartile (103 clips, 32% hit rate vs a 25% base rate; 95% CI 24-42%; q=0.013 across 86 tested)",
+      "antecedent": [
+        "caption:caption_medium_11_30w",
+        "duration:extended_60s_plus"
+      ],
+      "lift": 1.278,
+      "superiority": 0.587,
+      "support": 0.1,
+      "confidence_pct": 32.0,
+      "confidence_ci": [
+        0.238,
+        0.416
+      ],
+      "n": 103,
+      "q_value": 0.0134,
+      "tested": 86,
+      "weeks_pooled": 4,
+      "pool_size": 1033,
+      "strength": "moderate"
+    },
+    {
+      "rule": "a secondary trend ride angle → 1.15x more likely to reach the week's top quartile (118 clips, 29% hit rate vs a 25% base rate; 95% CI 21-38%; q=0.013 across 86 tested)",
+      "antecedent": [
+        "hook_secondary:trend_ride"
+      ],
+      "lift": 1.149,
+      "superiority": 0.583,
+      "support": 0.114,
+      "confidence_pct": 28.8,
+      "confidence_ci": [
+        0.214,
+        0.376
+      ],
+      "n": 118,
+      "q_value": 0.0134,
+      "tested": 86,
+      "weeks_pooled": 4,
+      "pool_size": 1033,
+      "strength": "moderate"
+    },
+    {
+      "rule": "a caption under 10 words + comedy content → 1.04x more likely to reach the week's top quartile (115 clips, 26% hit rate vs a 25% base rate; 95% CI 19-35%; q=0.013 across 86 tested)",
+      "antecedent": [
+        "caption:caption_short_1_10w",
+        "topic:comedy"
+      ],
+      "lift": 1.04,
+      "superiority": 0.582,
+      "support": 0.111,
+      "confidence_pct": 26.1,
+      "confidence_ci": [
+        0.189,
+        0.348
+      ],
+      "n": 115,
+      "q_value": 0.0134,
+      "tested": 86,
+      "weeks_pooled": 4,
+      "pool_size": 1033,
+      "strength": "moderate"
+    },
+    {
+      "rule": "capitalised words in the hook → 1.31x more likely to reach the week's top quartile (58 clips, 33% hit rate vs a 25% base rate; 95% CI 22-46%; q=0.090 across 86 tested)",
+      "antecedent": [
+        "hook:shouty_caps"
+      ],
+      "lift": 1.307,
+      "superiority": 0.576,
+      "support": 0.056,
+      "confidence_pct": 32.8,
+      "confidence_ci": [
+        0.221,
+        0.456
+      ],
+      "n": 58,
+      "q_value": 0.0897,
+      "tested": 86,
+      "weeks_pooled": 4,
+      "pool_size": 1033,
+      "strength": "tentative"
+    },
+    {
+      "rule": "a runtime over 60s → 1.23x more likely to reach the week's top quartile (332 clips, 31% hit rate vs a 25% base rate; 95% CI 26-36%; q=0.003 across 86 tested)",
+      "antecedent": [
+        "duration:extended_60s_plus"
+      ],
+      "lift": 1.225,
+      "superiority": 0.574,
+      "support": 0.321,
+      "confidence_pct": 30.7,
+      "confidence_ci": [
+        0.26,
+        0.359
+      ],
+      "n": 332,
+      "q_value": 0.0026,
+      "tested": 86,
+      "weeks_pooled": 4,
+      "pool_size": 1033,
+      "strength": "strong"
+    },
+    {
+      "rule": "a caption under 10 words + a trend ride hook → 1.09x more likely to reach the week's top quartile (272 clips, 27% hit rate vs a 25% base rate; 95% CI 22-33%; q=0.004 across 86 tested)",
+      "antecedent": [
+        "caption:caption_short_1_10w",
+        "hook:trend_ride"
+      ],
+      "lift": 1.085,
+      "superiority": 0.571,
+      "support": 0.263,
+      "confidence_pct": 27.2,
+      "confidence_ci": [
+        0.223,
+        0.328
+      ],
+      "n": 272,
+      "q_value": 0.0041,
+      "tested": 86,
+      "weeks_pooled": 4,
+      "pool_size": 1033,
+      "strength": "strong"
+    },
+    {
+      "rule": "an 11-30 word caption + comedy content → 1.30x more likely to reach the week's top quartile (120 clips, 32% hit rate vs a 25% base rate; 95% CI 25-41%; q=0.029 across 86 tested)",
+      "antecedent": [
+        "caption:caption_medium_11_30w",
+        "topic:comedy"
+      ],
+      "lift": 1.296,
+      "superiority": 0.57,
+      "support": 0.116,
+      "confidence_pct": 32.5,
+      "confidence_ci": [
+        0.248,
+        0.413
+      ],
+      "n": 120,
+      "q_value": 0.0286,
+      "tested": 86,
+      "weeks_pooled": 4,
+      "pool_size": 1033,
+      "strength": "moderate"
+    },
+    {
+      "rule": "an 11-30 word caption + an emoji in the caption → 1.17x more likely to reach the week's top quartile (221 clips, 29% hit rate vs a 25% base rate; 95% CI 24-36%; q=0.013 across 86 tested)",
+      "antecedent": [
+        "caption:caption_medium_11_30w",
+        "caption:has_emoji"
+      ],
+      "lift": 1.173,
+      "superiority": 0.564,
+      "support": 0.214,
+      "confidence_pct": 29.4,
+      "confidence_ci": [
+        0.238,
+        0.357
+      ],
+      "n": 221,
+      "q_value": 0.0134,
+      "tested": 86,
+      "weeks_pooled": 4,
+      "pool_size": 1033,
+      "strength": "moderate"
+    }
+  ],
+  "mining": {
+    "clips_in_pool": 1033,
+    "weeks_pooled": 4,
+    "hypotheses_tested": 86,
+    "fdr_level": 0.1,
+    "note": "Rules are Fisher/rank tested and Benjamini-Hochberg corrected at a 10% false discovery rate. Statistical power depends on pool size: measured recall of a real 2x effect was 16% at 200 clips, 76% at 800, and 96% at 1200. Few or no rules usually means not enough history yet, not that nothing is true."
+  },
+  "recommendations": [
+    {
+      "recommendation": "Run 30 to 60 seconds, and write an 11-30 word caption.",
+      "evidence": "an 11-30 word caption + a 30-60s runtime → 1.55x more likely to reach the week's top quartile (77 clips, 39% hit rate vs a 25% base rate; 95% CI 29-50%; q=0.021 across 86 tested)",
+      "lift": 1.55,
+      "sample_size": 77,
+      "confidence": "moderate",
+      "scoped_to_niche": false
+    },
+    {
+      "recommendation": "Layer in a trend ride angle as well, and use 4-10 hashtags.",
+      "evidence": "4-10 hashtags + a secondary trend ride angle → 1.37x more likely to reach the week's top quartile (67 clips, 34% hit rate vs a 25% base rate; 95% CI 24-46%; q=0.005 across 86 tested)",
+      "lift": 1.37,
+      "sample_size": 67,
+      "confidence": "strong",
+      "scoped_to_niche": false
+    },
+    {
+      "recommendation": "Go past 60 seconds, and keep the caption under 10 words.",
+      "evidence": "a caption under 10 words + a runtime over 60s → 1.33x more likely to reach the week's top quartile (126 clips, 33% hit rate vs a 25% base rate; 95% CI 26-42%; q=0.003 across 86 tested)",
+      "lift": 1.33,
+      "sample_size": 126,
+      "confidence": "strong",
+      "scoped_to_niche": false
+    },
+    {
+      "recommendation": "Open on a shouty caps hook.",
+      "evidence": "capitalised words in the hook → 1.31x more likely to reach the week's top quartile (58 clips, 33% hit rate vs a 25% base rate; 95% CI 22-46%; q=0.090 across 86 tested)",
+      "lift": 1.31,
+      "sample_size": 58,
+      "confidence": "tentative",
+      "scoped_to_niche": false
+    },
+    {
+      "recommendation": "Write an 11-30 word caption (in comedy content).",
+      "evidence": "an 11-30 word caption + comedy content → 1.30x more likely to reach the week's top quartile (120 clips, 32% hit rate vs a 25% base rate; 95% CI 25-41%; q=0.029 across 86 tested)",
+      "lift": 1.3,
+      "sample_size": 120,
+      "confidence": "moderate",
+      "scoped_to_niche": false
+    },
+    {
+      "recommendation": "Go past 60 seconds, and write an 11-30 word caption.",
+      "evidence": "an 11-30 word caption + a runtime over 60s → 1.28x more likely to reach the week's top quartile (103 clips, 32% hit rate vs a 25% base rate; 95% CI 24-42%; q=0.013 across 86 tested)",
+      "lift": 1.28,
+      "sample_size": 103,
+      "confidence": "moderate",
+      "scoped_to_niche": false
+    },
+    {
+      "recommendation": "Go past 60 seconds, and put an emoji in the caption.",
+      "evidence": "an emoji in the caption + a runtime over 60s → 1.28x more likely to reach the week's top quartile (203 clips, 32% hit rate vs a 25% base rate; 95% CI 26-39%; q=0.003 across 86 tested)",
+      "lift": 1.28,
+      "sample_size": 203,
+      "confidence": "strong",
+      "scoped_to_niche": false
+    },
+    {
+      "recommendation": "Go past 60 seconds.",
+      "evidence": "a runtime over 60s → 1.23x more likely to reach the week's top quartile (332 clips, 31% hit rate vs a 25% base rate; 95% CI 26-36%; q=0.003 across 86 tested)",
+      "lift": 1.23,
+      "sample_size": 332,
+      "confidence": "strong",
+      "scoped_to_niche": false
+    }
+  ],
+  "benchmark": {
+    "available": false,
+    "reason": "No Instagram Graph API data. Set IG_ACCESS_TOKEN and IG_USER_ID."
+  }
+}
